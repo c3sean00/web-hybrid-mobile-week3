@@ -1,0 +1,57 @@
+# React Native
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+build/
+dist/
+*.tgz
+
+# React Native specific
+*.hmap
+*.ipa
+*.apk
+
+# Bundle artifacts
+*.jsbundle
+
+# CocoaPods
+ios/Pods/
+ios/Podfile.lock
+
+# Android/IntelliJ
+android/.idea
+android/.gradle
+android/build/
+android/gradlew
+android/gradlew.bat
+android/local.properties
+*.iml
+
+# Logs
+logs/
+*.log
+
+# Lock files (optional - uncomment if you want to ignore them)
+# package-lock.json
+# yarn.lock
+
+# Temporary files
+tmp/
+temp/
